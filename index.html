@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumo 🌟 - Programme Scolaire</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="stars-container">
+            <span class="star">⭐</span><span class="star">✨</span><span class="star">⭐</span><span class="star">✨</span><span class="star">⭐</span>
+        </div>
+        <div class="logo">
+            <div class="logo-circle">
+                <img src="logo.png" alt="Lumo Logo">
+            </div>
+        </div>
+        <div class="stars-container">
+            <span class="star">⭐</span><span class="star">✨</span><span class="star">⭐</span><span class="star">✨</span><span class="star">⭐</span>
+        </div>
+    </header>
+
+    <main>
+        <!-- Class Selection Screen -->
+        <section id="class-selection" class="screen active">
+            <h2>🎒 Choisissez une classe</h2>
+            
+            <div class="school-section">
+                <h3>🏫 Maternelle</h3>
+                <div class="class-buttons">
+                    <button class="class-btn" data-class="petite_section">
+                        <span class="emoji">🐣</span>
+                        <span class="class-name">Petite Section</span>
+                        <span class="age">3-4 ans</span>
+                    </button>
+                    <button class="class-btn" data-class="moyenne_section">
+                        <span class="emoji">🐥</span>
+                        <span class="class-name">Moyenne Section</span>
+                        <span class="age">4-5 ans</span>
+                    </button>
+                    <button class="class-btn" data-class="grande_section">
+                        <span class="emoji">🐤</span>
+                        <span class="class-name">Grande Section</span>
+                        <span class="age">5-6 ans</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="school-section">
+                <h3>📖 Élémentaire</h3>
+                <div class="class-buttons">
+                    <button class="class-btn" data-class="cp">
+                        <span class="emoji">📗</span>
+                        <span class="class-name">CP</span>
+                        <span class="age">6-7 ans</span>
+                    </button>
+                    <button class="class-btn" data-class="ce1">
+                        <span class="emoji">📘</span>
+                        <span class="class-name">CE1</span>
+                        <span class="age">7-8 ans</span>
+                    </button>
+                    <button class="class-btn" data-class="ce2">
+                        <span class="emoji">📙</span>
+                        <span class="class-name">CE2</span>
+                        <span class="age">8-9 ans</span>
+                    </button>
+                    <button class="class-btn" data-class="cm1">
+                        <span class="emoji">📕</span>
+                        <span class="class-name">CM1</span>
+                        <span class="age">9-10 ans</span>
+                    </button>
+                    <button class="class-btn" data-class="cm2">
+                        <span class="emoji">📓</span>
+                        <span class="class-name">CM2</span>
+                        <span class="age">10-11 ans</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Learning Cards Screen -->
+        <section id="cards-screen" class="screen">
+            <div class="cards-header">
+                <button id="back-btn" class="back-btn">⬅️ Retour</button>
+                <h2 id="current-class-title">📚 Programme</h2>
+                <div class="filter-container">
+                    <label for="category-filter">🏷️ Filtrer:</label>
+                    <select id="category-filter">
+                        <option value="all">Toutes les catégories</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="🔍 Rechercher une fiche...">
+            </div>
+
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+                <span id="progress-text">0 / 0 fiches</span>
+            </div>
+
+            <div id="cards-container" class="cards-grid">
+                <!-- Cards will be loaded here -->
+            </div>
+        </section>
+
+        <!-- Card Detail Modal -->
+        <div id="card-modal" class="modal">
+            <div class="modal-content">
+                <button class="close-modal">✖️</button>
+                <div class="modal-header">
+                    <span id="modal-emoji" class="modal-emoji"></span>
+                    <h2 id="modal-title"></h2>
+                </div>
+                <div class="modal-image-container">
+                    <div id="modal-image" class="modal-image"></div>
+                </div>
+                <div class="modal-body">
+                    <div class="modal-section">
+                        <h3>📝 Description</h3>
+                        <p id="modal-description"></p>
+                    </div>
+                    <div class="modal-section">
+                        <h3>🎯 Exercices</h3>
+                        <ul id="modal-exercises"></ul>
+                    </div>
+                    <div class="modal-section">
+                        <h3>💡 Conseils</h3>
+                        <p id="modal-tips"></p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button id="mark-learned" class="btn-learned">✅ Marquer comme appris</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>🌟 Lumo - Fait avec ❤️ pour les enfants</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

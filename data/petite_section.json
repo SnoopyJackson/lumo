@@ -1,0 +1,1507 @@
+{
+  "class": "Petite Section",
+  "age": "3-4 ans",
+  "description": "Programme de la Petite Section de Maternelle",
+  "cards": [
+    {
+      "id": 1,
+      "title": "Reconnaître son prénom",
+      "emoji": "📛",
+      "image": "📛",
+      "category": "Langage",
+      "description": "L'enfant apprend à reconnaître son prénom écrit parmi d'autres prénoms. C'est souvent le premier mot qu'il identifie.",
+      "exercises": [
+        "Retrouver son étiquette prénom parmi celles des camarades",
+        "Décorer les lettres de son prénom",
+        "Jeu de memory avec les prénoms de la classe",
+        "Reconstituer son prénom avec des lettres mobiles"
+      ],
+      "tips": "Commencez par la première lettre, elle est souvent la plus facile à retenir !"
+    },
+    {
+      "id": 2,
+      "title": "Reconnaître les lettres de l'alphabet",
+      "emoji": "🔤",
+      "image": "🅰️",
+      "category": "Langage",
+      "description": "Découverte des 26 lettres de l'alphabet en majuscules. L'enfant apprend à les nommer et les reconnaître.",
+      "exercises": [
+        "Chanter la chanson de l'alphabet",
+        "Jouer au loto des lettres",
+        "Tracer les lettres dans le sable ou la semoule",
+        "Chercher des lettres dans les magazines"
+      ],
+      "tips": "Les comptines alphabet aident beaucoup à mémoriser l'ordre des lettres ! 🎵"
+    },
+    {
+      "id": 3,
+      "title": "Compter jusqu'à 3",
+      "emoji": "🔢",
+      "image": "1️⃣2️⃣3️⃣",
+      "category": "Mathématiques",
+      "description": "L'enfant apprend à compter de 1 à 3 en associant le nombre à une quantité d'objets.",
+      "exercises": [
+        "Compter des jouets, des doigts, des bonbons",
+        "Montrer 1, 2 ou 3 doigts",
+        "Chanter '1, 2, 3, nous irons au bois'",
+        "Placer le bon nombre d'objets demandé"
+      ],
+      "tips": "Utilisez les comptines numériques pour rendre l'apprentissage ludique ! 🎶"
+    },
+    {
+      "id": 4,
+      "title": "Reconnaître les couleurs de base",
+      "emoji": "🌈",
+      "image": "🔴🔵🟡",
+      "category": "Découverte du monde",
+      "description": "Apprendre à nommer et reconnaître les couleurs : rouge, bleu, jaune, vert.",
+      "exercises": [
+        "Trier des objets par couleur",
+        "Jeu 'Jacques a dit' avec les couleurs",
+        "Colorier avec la bonne couleur demandée",
+        "Chasse aux couleurs dans la maison"
+      ],
+      "tips": "Commencez par les 3 couleurs primaires avant d'ajouter les autres ! 🎨"
+    },
+    {
+      "id": 5,
+      "title": "Tenir correctement un crayon",
+      "emoji": "✏️",
+      "image": "✏️",
+      "category": "Motricité fine",
+      "description": "L'enfant apprend la prise en pince (pouce, index, majeur) pour bien tenir son crayon.",
+      "exercises": [
+        "Exercices de pince avec des pinces à linge",
+        "Manipuler de petits objets",
+        "Colorier sans dépasser",
+        "Tracer des lignes et des ronds"
+      ],
+      "tips": "Des crayons triangulaires facilitent la bonne prise en main ! ✨"
+    },
+    {
+      "id": 6,
+      "title": "Dire bonjour et au revoir",
+      "emoji": "👋",
+      "image": "👋",
+      "category": "Vivre ensemble",
+      "description": "Apprendre les formules de politesse de base pour saluer les autres.",
+      "exercises": [
+        "Dire bonjour à la maîtresse chaque matin",
+        "Jouer à la marchande avec politesse",
+        "Chanter des comptines de bonjour",
+        "Saluer les camarades et adultes"
+      ],
+      "tips": "Montrez l'exemple en saluant toujours votre enfant ! 😊"
+    },
+    {
+      "id": 7,
+      "title": "S'habiller seul",
+      "emoji": "👕",
+      "image": "👕",
+      "category": "Autonomie",
+      "description": "L'enfant apprend à enfiler ses vêtements simples : t-shirt, pantalon, chaussures.",
+      "exercises": [
+        "S'entraîner avec des vêtements amples",
+        "Jeu de la course à l'habillage",
+        "Apprendre l'ordre des vêtements",
+        "Boutonner de gros boutons"
+      ],
+      "tips": "Laissez du temps le matin, la patience est la clé ! ⏰"
+    },
+    {
+      "id": 8,
+      "title": "Reconnaître le cercle",
+      "emoji": "⭕",
+      "image": "⭕",
+      "category": "Mathématiques",
+      "description": "Identifier la forme ronde/cercle parmi d'autres formes géométriques.",
+      "exercises": [
+        "Chercher des objets ronds dans la maison",
+        "Tracer des cercles avec un doigt",
+        "Trier les formes rondes",
+        "Faire des empreintes rondes en peinture"
+      ],
+      "tips": "Le soleil, les roues, les assiettes... les exemples sont partout ! ☀️"
+    },
+    {
+      "id": 9,
+      "title": "Reconnaître le carré",
+      "emoji": "🟦",
+      "image": "⬜",
+      "category": "Mathématiques",
+      "description": "Identifier le carré et comprendre qu'il a 4 côtés égaux.",
+      "exercises": [
+        "Chercher des carrés autour de soi",
+        "Construire des carrés avec des bâtonnets",
+        "Trier les formes carrées",
+        "Dessiner des carrés"
+      ],
+      "tips": "Les fenêtres, les carreaux du sol sont de bons exemples ! 🪟"
+    },
+    {
+      "id": 10,
+      "title": "Reconnaître le triangle",
+      "emoji": "🔺",
+      "image": "🔺",
+      "category": "Mathématiques",
+      "description": "Identifier le triangle et compter ses 3 côtés.",
+      "exercises": [
+        "Former des triangles avec son corps",
+        "Trouver des triangles dans l'environnement",
+        "Construire des triangles avec des pailles",
+        "Colorier des triangles"
+      ],
+      "tips": "Les toits des maisons, les parts de pizza... pensez visuel ! 🍕"
+    },
+    {
+      "id": 11,
+      "title": "Se laver les mains",
+      "emoji": "🧼",
+      "image": "🧼",
+      "category": "Autonomie",
+      "description": "Apprendre les étapes du lavage des mains : mouiller, savonner, frotter, rincer, sécher.",
+      "exercises": [
+        "Chanter une chanson pendant le lavage (30 secondes)",
+        "Nommer les étapes dans l'ordre",
+        "Se laver les mains avant chaque repas",
+        "Jouer au docteur qui se lave les mains"
+      ],
+      "tips": "Chantez 'Joyeux anniversaire' 2 fois pour le bon timing ! 🎂"
+    },
+    {
+      "id": 12,
+      "title": "Connaître les parties du corps",
+      "emoji": "🧍",
+      "image": "🧍",
+      "category": "Découverte du monde",
+      "description": "Nommer et montrer les principales parties du corps : tête, bras, jambes, ventre, dos, mains, pieds.",
+      "exercises": [
+        "Chanter 'Jean Petit qui danse'",
+        "Dessiner un bonhomme",
+        "Jeu 'Jacques a dit' corporel",
+        "Montrer les parties sur une poupée"
+      ],
+      "tips": "La chanson 'Tête, épaules, genoux et pieds' est parfaite ! 🎵"
+    },
+    {
+      "id": 13,
+      "title": "Écouter une histoire",
+      "emoji": "📖",
+      "image": "📖",
+      "category": "Langage",
+      "description": "Rester attentif pendant la lecture d'une histoire courte (5-10 minutes).",
+      "exercises": [
+        "Écouter une histoire chaque soir",
+        "Regarder les images et les décrire",
+        "Poser des questions sur l'histoire",
+        "Raconter ce qui s'est passé"
+      ],
+      "tips": "Choisissez des livres avec de belles illustrations colorées ! 📚"
+    },
+    {
+      "id": 14,
+      "title": "Ranger ses affaires",
+      "emoji": "🎒",
+      "image": "🎒",
+      "category": "Autonomie",
+      "description": "Apprendre à ranger ses jouets et affaires à leur place.",
+      "exercises": [
+        "Ranger les jouets après avoir joué",
+        "Avoir une place pour chaque chose",
+        "Chanson du rangement",
+        "Course au rangement chronométré"
+      ],
+      "tips": "Utilisez des bacs avec images pour faciliter le rangement ! 📦"
+    },
+    {
+      "id": 15,
+      "title": "Courir",
+      "emoji": "🏃",
+      "image": "🏃",
+      "category": "Motricité globale",
+      "description": "Courir en maîtrisant sa vitesse et en évitant les obstacles.",
+      "exercises": [
+        "Courses simples dans le jardin",
+        "Jeux de poursuite adaptés",
+        "Courir vite puis lentement",
+        "Slalom entre des plots"
+      ],
+      "tips": "Variez les surfaces : herbe, sable, sol dur ! 🌳"
+    },
+    {
+      "id": 16,
+      "title": "Sauter à pieds joints",
+      "emoji": "🦘",
+      "image": "🦘",
+      "category": "Motricité globale",
+      "description": "Réaliser des sauts pieds joints, sur place puis en se déplaçant.",
+      "exercises": [
+        "Sauter comme un lapin",
+        "Sauter dans des cerceaux",
+        "Sauter par-dessus une ligne",
+        "Compter ses sauts"
+      ],
+      "tips": "Commencez par des petits sauts sur place avant les déplacements ! 🐰"
+    },
+    {
+      "id": 17,
+      "title": "Lancer une balle",
+      "emoji": "🥎",
+      "image": "🥎",
+      "category": "Motricité globale",
+      "description": "Apprendre à lancer une balle vers une cible ou un partenaire.",
+      "exercises": [
+        "Lancer dans un panier",
+        "Faire rouler une balle",
+        "Jeu de quilles",
+        "Lancer à un partenaire proche"
+      ],
+      "tips": "Commencez avec des balles légères et de grande taille ! ⚾"
+    },
+    {
+      "id": 18,
+      "title": "Faire des puzzles simples",
+      "emoji": "🧩",
+      "image": "🧩",
+      "category": "Motricité fine",
+      "description": "Assembler des puzzles de 4 à 10 pièces.",
+      "exercises": [
+        "Puzzles encastrements",
+        "Puzzles 4 pièces puis augmenter",
+        "Observer l'image modèle",
+        "Commencer par les bords"
+      ],
+      "tips": "Choisissez des puzzles avec des images qui plaisent à l'enfant ! 🖼️"
+    },
+    {
+      "id": 19,
+      "title": "Découper avec des ciseaux",
+      "emoji": "✂️",
+      "image": "✂️",
+      "category": "Motricité fine",
+      "description": "Apprendre à tenir des ciseaux et découper en ligne droite.",
+      "exercises": [
+        "Découper de la pâte à modeler",
+        "Franges dans du papier",
+        "Suivre une ligne épaisse",
+        "Découper des formes simples"
+      ],
+      "tips": "Utilisez des ciseaux à bouts ronds adaptés aux enfants ! 🔒"
+    },
+    {
+      "id": 20,
+      "title": "Coller",
+      "emoji": "📎",
+      "image": "🖌️",
+      "category": "Motricité fine",
+      "description": "Utiliser de la colle pour assembler des éléments sur une feuille.",
+      "exercises": [
+        "Collage de gommettes",
+        "Coller des formes découpées",
+        "Créer un bonhomme en collage",
+        "Doser la colle correctement"
+      ],
+      "tips": "Les bâtons de colle sont plus faciles que la colle liquide ! 👍"
+    },
+    {
+      "id": 21,
+      "title": "Connaître les animaux de la ferme",
+      "emoji": "🐄",
+      "image": "🐄🐷🐔",
+      "category": "Découverte du monde",
+      "description": "Reconnaître et nommer les animaux de la ferme : vache, cochon, poule, mouton, cheval, canard.",
+      "exercises": [
+        "Imiter les cris des animaux",
+        "Associer l'animal à son cri",
+        "Loto des animaux",
+        "Visiter une ferme pédagogique"
+      ],
+      "tips": "Les livres sonores sont excellents pour apprendre les cris ! 🔊"
+    },
+    {
+      "id": 22,
+      "title": "Connaître les animaux sauvages",
+      "emoji": "🦁",
+      "image": "🦁🐘🦒",
+      "category": "Découverte du monde",
+      "description": "Reconnaître les animaux sauvages communs : lion, éléphant, girafe, singe, zèbre.",
+      "exercises": [
+        "Regarder des documentaires adaptés",
+        "Jouer avec des figurines d'animaux",
+        "Colorier des animaux sauvages",
+        "Memory des animaux"
+      ],
+      "tips": "Une visite au zoo rend l'apprentissage inoubliable ! 🦓"
+    },
+    {
+      "id": 23,
+      "title": "Dire merci et s'il te plaît",
+      "emoji": "🙏",
+      "image": "🙏",
+      "category": "Vivre ensemble",
+      "description": "Utiliser les mots magiques dans la vie quotidienne.",
+      "exercises": [
+        "Jeu de rôle au restaurant",
+        "Rappeler à chaque occasion",
+        "Histoire sur la politesse",
+        "Féliciter quand l'enfant les utilise"
+      ],
+      "tips": "Soyez l'exemple : dites toujours merci à votre enfant ! 💝"
+    },
+    {
+      "id": 24,
+      "title": "Partager",
+      "emoji": "🤝",
+      "image": "🤝",
+      "category": "Vivre ensemble",
+      "description": "Apprendre à partager les jouets et le matériel avec les autres.",
+      "exercises": [
+        "Jouer à plusieurs avec un même jouet",
+        "Tour de rôle avec un sablier",
+        "Histoire sur le partage",
+        "Féliciter quand l'enfant partage"
+      ],
+      "tips": "Le partage s'apprend progressivement, soyez patient ! 💕"
+    },
+    {
+      "id": 25,
+      "title": "Attendre son tour",
+      "emoji": "⏳",
+      "image": "⏳",
+      "category": "Vivre ensemble",
+      "description": "Patienter et attendre son tour lors des activités de groupe.",
+      "exercises": [
+        "Jeux de société simples",
+        "File d'attente au toboggan",
+        "Utiliser un bâton de parole",
+        "Chanter en attendant"
+      ],
+      "tips": "Expliquez pourquoi on attend : c'est plus facile de comprendre ! ⌛"
+    },
+    {
+      "id": 26,
+      "title": "Chanter des comptines",
+      "emoji": "🎤",
+      "image": "🎤",
+      "category": "Langage",
+      "description": "Mémoriser et chanter des comptines simples.",
+      "exercises": [
+        "Une souris verte",
+        "Pomme de reinette",
+        "Ainsi font font font",
+        "Frère Jacques"
+      ],
+      "tips": "Répétez souvent les mêmes comptines pour les mémoriser ! 🎶"
+    },
+    {
+      "id": 27,
+      "title": "Reconnaître les bruits du quotidien",
+      "emoji": "👂",
+      "image": "👂",
+      "category": "Découverte du monde",
+      "description": "Identifier les sons de la vie quotidienne : téléphone, voiture, cloche, etc.",
+      "exercises": [
+        "Jeu des bruits mystères",
+        "Loto sonore",
+        "Écouter les sons dehors",
+        "Imiter des bruits"
+      ],
+      "tips": "Fermez les yeux pour mieux vous concentrer sur les sons ! 🔔"
+    },
+    {
+      "id": 28,
+      "title": "Manger proprement",
+      "emoji": "🍽️",
+      "image": "🍽️",
+      "category": "Autonomie",
+      "description": "Utiliser correctement sa cuillère et manger sans trop se salir.",
+      "exercises": [
+        "S'entraîner avec des aliments faciles",
+        "Essuyer sa bouche avec la serviette",
+        "Rester assis pendant le repas",
+        "Goûter à tout"
+      ],
+      "tips": "Un bavoir ou tablier protège les vêtements pendant l'apprentissage ! 🥄"
+    },
+    {
+      "id": 29,
+      "title": "Aller aux toilettes seul",
+      "emoji": "🚽",
+      "image": "🚽",
+      "category": "Autonomie",
+      "description": "Être propre et aller aux toilettes de manière autonome.",
+      "exercises": [
+        "Reconnaître le besoin d'y aller",
+        "Baisser et remonter son pantalon",
+        "S'essuyer correctement",
+        "Tirer la chasse et se laver les mains"
+      ],
+      "tips": "Félicitez chaque réussite, même les petites ! 🌟"
+    },
+    {
+      "id": 30,
+      "title": "Connaître son âge",
+      "emoji": "🎂",
+      "image": "🎂",
+      "category": "Découverte du monde",
+      "description": "Savoir dire son âge et montrer le nombre de doigts correspondant.",
+      "exercises": [
+        "Montrer 3 ou 4 doigts selon l'âge",
+        "Dire 'J'ai 3 ans'",
+        "Parler de son anniversaire",
+        "Comparer avec les copains"
+      ],
+      "tips": "Les photos d'anniversaire aident à visualiser ! 📸"
+    },
+    {
+      "id": 31,
+      "title": "Différencier jour et nuit",
+      "emoji": "🌞",
+      "image": "🌞🌙",
+      "category": "Découverte du monde",
+      "description": "Comprendre la différence entre le jour (soleil) et la nuit (lune, étoiles).",
+      "exercises": [
+        "Observer le ciel le matin et le soir",
+        "Dessiner le soleil et la lune",
+        "Parler des activités jour/nuit",
+        "Lire des histoires sur ce thème"
+      ],
+      "tips": "Associez jour = jouer, nuit = dormir pour simplifier ! 😴"
+    },
+    {
+      "id": 32,
+      "title": "Reconnaître les fruits courants",
+      "emoji": "🍎",
+      "image": "🍎🍌🍊",
+      "category": "Découverte du monde",
+      "description": "Nommer les fruits du quotidien : pomme, banane, orange, fraise, raisin.",
+      "exercises": [
+        "Goûter différents fruits",
+        "Jeu de devinettes tactiles",
+        "Loto des fruits",
+        "Dessiner et colorier des fruits"
+      ],
+      "tips": "Cuisinez ensemble une salade de fruits ! 🥗"
+    },
+    {
+      "id": 33,
+      "title": "Reconnaître les légumes courants",
+      "emoji": "🥕",
+      "image": "🥕🥒🍅",
+      "category": "Découverte du monde",
+      "description": "Nommer les légumes courants : carotte, tomate, salade, haricots, pomme de terre.",
+      "exercises": [
+        "Faire les courses ensemble",
+        "Aider à préparer les repas",
+        "Planter des graines",
+        "Memory des légumes"
+      ],
+      "tips": "Un petit potager même en pot rend l'apprentissage vivant ! 🌱"
+    },
+    {
+      "id": 34,
+      "title": "Enfiler des perles",
+      "emoji": "📿",
+      "image": "📿",
+      "category": "Motricité fine",
+      "description": "Développer la coordination en enfilant de grosses perles sur un fil.",
+      "exercises": [
+        "Commencer par de grosses perles",
+        "Créer un collier pour maman",
+        "Alterner les couleurs",
+        "Réduire progressivement la taille"
+      ],
+      "tips": "Utilisez un fil rigide au début pour faciliter l'enfilage ! 💎"
+    },
+    {
+      "id": 35,
+      "title": "Modeler avec la pâte à modeler",
+      "emoji": "🎨",
+      "image": "🎨",
+      "category": "Motricité fine",
+      "description": "Manipuler la pâte à modeler : rouler, aplatir, faire des boules et boudins.",
+      "exercises": [
+        "Faire des boules et des boudins",
+        "Créer un bonhomme simple",
+        "Utiliser des emporte-pièces",
+        "Mélanger les couleurs"
+      ],
+      "tips": "La pâte à modeler maison est économique et sans danger ! 🏠"
+    },
+    {
+      "id": 36,
+      "title": "Peindre avec les doigts",
+      "emoji": "🖐️",
+      "image": "🖐️",
+      "category": "Arts",
+      "description": "Découvrir la peinture en utilisant ses doigts comme outils.",
+      "exercises": [
+        "Empreintes de doigts",
+        "Peindre avec la paume",
+        "Mélanger les couleurs",
+        "Créer des traces et motifs"
+      ],
+      "tips": "Protégez bien la table et les vêtements ! 🎨"
+    },
+    {
+      "id": 37,
+      "title": "Utiliser un pinceau",
+      "emoji": "🖌️",
+      "image": "🖌️",
+      "category": "Arts",
+      "description": "Tenir un pinceau et peindre de manière contrôlée.",
+      "exercises": [
+        "Peindre de grandes surfaces",
+        "Suivre un tracé",
+        "Peindre dans un cadre",
+        "Nettoyer son pinceau entre les couleurs"
+      ],
+      "tips": "Choisissez des pinceaux à gros manche, plus faciles à tenir ! ✨"
+    },
+    {
+      "id": 38,
+      "title": "Empiler des objets",
+      "emoji": "🏗️",
+      "image": "🧱",
+      "category": "Motricité fine",
+      "description": "Construire des tours en empilant des cubes ou des blocs.",
+      "exercises": [
+        "Tour de 5-6 cubes",
+        "Empiler par ordre de taille",
+        "Constructions libres",
+        "Démolir et recommencer"
+      ],
+      "tips": "Célébrez la construction ET la démolition ! 🎉"
+    },
+    {
+      "id": 39,
+      "title": "Reconnaître grand et petit",
+      "emoji": "📏",
+      "image": "📏",
+      "category": "Mathématiques",
+      "description": "Comparer deux objets et identifier le plus grand et le plus petit.",
+      "exercises": [
+        "Comparer des jouets",
+        "Ranger du plus petit au plus grand",
+        "Se comparer aux copains",
+        "Dessiner grand et petit"
+      ],
+      "tips": "Utilisez les termes dans la vie quotidienne ! 🐘🐭"
+    },
+    {
+      "id": 40,
+      "title": "Différencier haut et bas",
+      "emoji": "⬆️",
+      "image": "⬆️⬇️",
+      "category": "Mathématiques",
+      "description": "Comprendre les notions spatiales haut et bas.",
+      "exercises": [
+        "Lever les bras en haut",
+        "Poser les mains en bas",
+        "Placer des objets en haut/bas",
+        "Jeu 'Jacques a dit'"
+      ],
+      "tips": "Les gestes du corps aident à comprendre les concepts ! 🙆"
+    },
+    {
+      "id": 41,
+      "title": "Différencier devant et derrière",
+      "emoji": "👀",
+      "image": "🔙🔜",
+      "category": "Mathématiques",
+      "description": "Comprendre les positions devant et derrière.",
+      "exercises": [
+        "Se cacher derrière une chaise",
+        "Mettre un jouet devant soi",
+        "Jeu du petit train",
+        "Suivre des consignes spatiales"
+      ],
+      "tips": "Le jeu 'cache-cache' est parfait pour ces notions ! 🙈"
+    },
+    {
+      "id": 42,
+      "title": "Reconnaître les émotions de base",
+      "emoji": "😊",
+      "image": "😊😢😠",
+      "category": "Vivre ensemble",
+      "description": "Identifier et nommer : content, triste, en colère, peur.",
+      "exercises": [
+        "Jeu des visages émotions",
+        "Lire des histoires sur les émotions",
+        "Exprimer 'Je suis...'",
+        "Dessiner les émotions"
+      ],
+      "tips": "Nommez vos propres émotions pour montrer l'exemple ! 💭"
+    },
+    {
+      "id": 43,
+      "title": "Se moucher",
+      "emoji": "🤧",
+      "image": "🤧",
+      "category": "Autonomie",
+      "description": "Apprendre à se moucher correctement dans un mouchoir.",
+      "exercises": [
+        "Souffler par le nez",
+        "Jeu de la plume à faire voler",
+        "Fermer une narine puis l'autre",
+        "Jeter le mouchoir à la poubelle"
+      ],
+      "tips": "Les mouchoirs en papier sont plus hygiéniques ! 🧻"
+    },
+    {
+      "id": 44,
+      "title": "Mettre ses chaussures",
+      "emoji": "👟",
+      "image": "👟",
+      "category": "Autonomie",
+      "description": "Enfiler ses chaussures, reconnaître le pied gauche et droit.",
+      "exercises": [
+        "Chaussures à scratch d'abord",
+        "Repère visuel gauche/droite",
+        "Jeu de la course aux chaussures",
+        "Vérifier si c'est le bon pied"
+      ],
+      "tips": "Collez un autocollant coupé en deux dans chaque chaussure ! 🎯"
+    },
+    {
+      "id": 45,
+      "title": "Enfiler son manteau",
+      "emoji": "🧥",
+      "image": "🧥",
+      "category": "Autonomie",
+      "description": "Technique pour enfiler son manteau seul (méthode du papillon).",
+      "exercises": [
+        "Poser le manteau au sol, capuche vers soi",
+        "Enfiler les bras, basculer par-dessus la tête",
+        "S'entraîner avec différents vêtements",
+        "Fermer la fermeture éclair"
+      ],
+      "tips": "La technique du papillon est magique une fois maîtrisée ! 🦋"
+    },
+    {
+      "id": 46,
+      "title": "Connaître les parties du visage",
+      "emoji": "👦",
+      "image": "👁️👃👄",
+      "category": "Découverte du monde",
+      "description": "Nommer yeux, nez, bouche, oreilles, cheveux, sourcils.",
+      "exercises": [
+        "Chanson 'J'ai deux yeux'",
+        "Dessiner un visage",
+        "Jeu du portrait robot",
+        "Décrire le visage d'une poupée"
+      ],
+      "tips": "Un miroir permet de s'observer en nommant ! 🪞"
+    },
+    {
+      "id": 47,
+      "title": "Compter jusqu'à 5",
+      "emoji": "🖐️",
+      "image": "1️⃣2️⃣3️⃣4️⃣5️⃣",
+      "category": "Mathématiques",
+      "description": "Réciter la comptine numérique jusqu'à 5 et dénombrer.",
+      "exercises": [
+        "Compter sur ses doigts",
+        "Comptine '1, 2, 3, 4, 5, j'ai pêché un poisson'",
+        "Placer 5 objets",
+        "Jeux de doigts numériques"
+      ],
+      "tips": "Les doigts de la main sont le meilleur outil ! 🖐️"
+    },
+    {
+      "id": 48,
+      "title": "Tracer des lignes horizontales",
+      "emoji": "➡️",
+      "image": "➡️",
+      "category": "Graphisme",
+      "description": "Tracer des lignes horizontales de gauche à droite.",
+      "exercises": [
+        "Tracer dans la semoule",
+        "Suivre une ligne pointillée",
+        "Dessiner des chemins",
+        "Peindre des bandes"
+      ],
+      "tips": "Commencez toujours de gauche à droite, comme pour écrire ! ✍️"
+    },
+    {
+      "id": 49,
+      "title": "Tracer des lignes verticales",
+      "emoji": "⬇️",
+      "image": "⬇️",
+      "category": "Graphisme",
+      "description": "Tracer des lignes verticales de haut en bas.",
+      "exercises": [
+        "Pluie qui tombe",
+        "Barreaux d'échelle",
+        "Tracer dans le sable",
+        "Lignes à la craie"
+      ],
+      "tips": "Dites 'de haut en bas' à chaque tracé ! ⬇️"
+    },
+    {
+      "id": 50,
+      "title": "Tracer des ronds",
+      "emoji": "⭕",
+      "image": "⭕",
+      "category": "Graphisme",
+      "description": "Tracer des cercles dans le bon sens (contraire des aiguilles d'une montre).",
+      "exercises": [
+        "Ronds dans la mousse à raser",
+        "Dessiner des ballons",
+        "Contourner des objets ronds",
+        "Spirales et escargots"
+      ],
+      "tips": "Le bon sens de rotation prépare à l'écriture des lettres rondes ! 🔄"
+    },
+    {
+      "id": 51,
+      "title": "Reconnaître le rouge",
+      "emoji": "🔴",
+      "image": "🔴",
+      "category": "Couleurs",
+      "description": "Identifier et nommer la couleur rouge.",
+      "exercises": [
+        "Chercher des objets rouges",
+        "Peindre en rouge",
+        "Trier les objets rouges",
+        "Habiller la poupée en rouge"
+      ],
+      "tips": "La tomate, la fraise, le camion de pompier sont de bons exemples ! 🍅"
+    },
+    {
+      "id": 52,
+      "title": "Reconnaître le bleu",
+      "emoji": "🔵",
+      "image": "🔵",
+      "category": "Couleurs",
+      "description": "Identifier et nommer la couleur bleue.",
+      "exercises": [
+        "Observer le ciel bleu",
+        "Colorier la mer en bleu",
+        "Trouver des objets bleus",
+        "Mélange bleu et blanc"
+      ],
+      "tips": "Le ciel et la mer aident à mémoriser le bleu ! 🌊"
+    },
+    {
+      "id": 53,
+      "title": "Reconnaître le jaune",
+      "emoji": "🟡",
+      "image": "🟡",
+      "category": "Couleurs",
+      "description": "Identifier et nommer la couleur jaune.",
+      "exercises": [
+        "Dessiner le soleil en jaune",
+        "Trouver des fruits jaunes",
+        "Peindre des poussins",
+        "Chasse au trésor jaune"
+      ],
+      "tips": "Le soleil, la banane, le citron sont jaunes ! ☀️"
+    },
+    {
+      "id": 54,
+      "title": "Reconnaître le vert",
+      "emoji": "🟢",
+      "image": "🟢",
+      "category": "Couleurs",
+      "description": "Identifier et nommer la couleur verte.",
+      "exercises": [
+        "Observer la nature verte",
+        "Peindre des arbres",
+        "Trouver des légumes verts",
+        "Mélanger jaune et bleu"
+      ],
+      "tips": "L'herbe, les feuilles, les crocodiles sont verts ! 🌿"
+    },
+    {
+      "id": 55,
+      "title": "Exprimer ses besoins",
+      "emoji": "💬",
+      "image": "💬",
+      "category": "Langage",
+      "description": "Dire quand on a faim, soif, sommeil, mal ou besoin d'aller aux toilettes.",
+      "exercises": [
+        "Phrases type : 'J'ai faim', 'J'ai soif'",
+        "Jeu de rôle sur les besoins",
+        "Images des besoins à montrer",
+        "Encourager à verbaliser"
+      ],
+      "tips": "Répondez toujours positivement quand l'enfant exprime un besoin ! 🗣️"
+    },
+    {
+      "id": 56,
+      "title": "Marcher sur une ligne",
+      "emoji": "🚶",
+      "image": "🚶",
+      "category": "Motricité globale",
+      "description": "Suivre une ligne tracée au sol en marchant dessus.",
+      "exercises": [
+        "Suivre une ligne de scotch",
+        "Marcher sur une poutre basse",
+        "Funambule imaginaire",
+        "Ligne courbe puis droite"
+      ],
+      "tips": "Regarder devant soi aide à garder l'équilibre ! 🎪"
+    },
+    {
+      "id": 57,
+      "title": "Ramper",
+      "emoji": "🐍",
+      "image": "🐍",
+      "category": "Motricité globale",
+      "description": "Se déplacer en rampant comme un serpent.",
+      "exercises": [
+        "Passer sous une table",
+        "Tunnel en carton",
+        "Parcours moteur",
+        "Imiter le serpent"
+      ],
+      "tips": "Le jeu du tunnel rend l'exercice amusant ! 🎯"
+    },
+    {
+      "id": 58,
+      "title": "Rouler",
+      "emoji": "🛞",
+      "image": "🛞",
+      "category": "Motricité globale",
+      "description": "Faire des roulades sur un tapis.",
+      "exercises": [
+        "Roulade avant sur matelas",
+        "Rouler sur le côté",
+        "Jeu de la boule",
+        "Roulade arrière assistée"
+      ],
+      "tips": "Toujours sur une surface molle et sécurisée ! 🛡️"
+    },
+    {
+      "id": 59,
+      "title": "Taper des mains en rythme",
+      "emoji": "👏",
+      "image": "👏",
+      "category": "Musique",
+      "description": "Suivre un rythme simple en tapant dans ses mains.",
+      "exercises": [
+        "Taper sur une chanson",
+        "Reproduire un rythme",
+        "Jeu de l'écho rythmique",
+        "Utiliser un tambourin"
+      ],
+      "tips": "Commencez par des rythmes très lents ! 🥁"
+    },
+    {
+      "id": 60,
+      "title": "Différencier fort et doucement",
+      "emoji": "🔊",
+      "image": "🔊🔈",
+      "category": "Musique",
+      "description": "Comprendre la différence entre un son fort et un son doux.",
+      "exercises": [
+        "Parler fort puis doucement",
+        "Écouter de la musique fort/doux",
+        "Taper fort/doucement sur un tambour",
+        "Jeu du chef d'orchestre"
+      ],
+      "tips": "Le jeu du lion (fort) et de la souris (doux) fonctionne bien ! 🦁🐭"
+    },
+    {
+      "id": 61,
+      "title": "Reconnaître son doudou",
+      "emoji": "🧸",
+      "image": "🧸",
+      "category": "Affectif",
+      "description": "Identifier son doudou ou objet transitionnel parmi d'autres.",
+      "exercises": [
+        "Retrouver son doudou caché",
+        "Parler de son doudou",
+        "Dessiner son doudou",
+        "Raconter l'histoire du doudou"
+      ],
+      "tips": "Le doudou aide à la séparation, respectez son importance ! ❤️"
+    },
+    {
+      "id": 62,
+      "title": "Reconnaître les membres de sa famille",
+      "emoji": "👨‍👩‍👧",
+      "image": "👨‍👩‍👧",
+      "category": "Découverte du monde",
+      "description": "Nommer papa, maman, frère, sœur, grands-parents.",
+      "exercises": [
+        "Album photo famille",
+        "Dessiner sa famille",
+        "Jouer à la dînette en famille",
+        "Arbre généalogique simplifié"
+      ],
+      "tips": "Les photos de famille sont d'excellents supports ! 📷"
+    },
+    {
+      "id": 63,
+      "title": "Comprendre une consigne simple",
+      "emoji": "📋",
+      "image": "📋",
+      "category": "Langage",
+      "description": "Écouter et exécuter une consigne simple à un élément.",
+      "exercises": [
+        "Va chercher le ballon",
+        "Donne-moi le livre",
+        "Jeu de Jacques a dit",
+        "Mimer des actions"
+      ],
+      "tips": "Une seule consigne à la fois, claire et courte ! 👂"
+    },
+    {
+      "id": 64,
+      "title": "Répondre à son prénom",
+      "emoji": "🙋",
+      "image": "🙋",
+      "category": "Langage",
+      "description": "Réagir quand on appelle son prénom en levant la main ou en répondant.",
+      "exercises": [
+        "Appel du matin",
+        "Jeu de cache-cache avec prénom",
+        "Répondre 'présent' ou 'oui'",
+        "Se reconnaître en photo"
+      ],
+      "tips": "Utilisez souvent le prénom de l'enfant positivement ! 📣"
+    },
+    {
+      "id": 65,
+      "title": "Ouvrir et fermer",
+      "emoji": "🚪",
+      "image": "🚪",
+      "category": "Motricité fine",
+      "description": "Manipuler des objets qui s'ouvrent et se ferment : boîtes, portes, zip.",
+      "exercises": [
+        "Boîtes à trésor",
+        "Fermetures éclair",
+        "Bouteilles à visser",
+        "Portes de placard"
+      ],
+      "tips": "Les busy board sont parfaits pour cet apprentissage ! 🎯"
+    },
+    {
+      "id": 66,
+      "title": "Transvaser",
+      "emoji": "🫗",
+      "image": "🫗",
+      "category": "Motricité fine",
+      "description": "Verser d'un récipient à un autre : eau, sable, graines.",
+      "exercises": [
+        "Verser de l'eau",
+        "Transvaser du riz",
+        "Jeux de sable",
+        "Se servir à boire"
+      ],
+      "tips": "Commencez avec des matières sèches avant les liquides ! 💧"
+    },
+    {
+      "id": 67,
+      "title": "Reconnaître le chaud et le froid",
+      "emoji": "🌡️",
+      "image": "🌡️",
+      "category": "Découverte du monde",
+      "description": "Différencier les sensations de chaud et de froid.",
+      "exercises": [
+        "Toucher de l'eau chaude/froide",
+        "Glaçon vs tisane tiède",
+        "Parler de la météo",
+        "Habiller selon la température"
+      ],
+      "tips": "La sécurité d'abord : jamais de très chaud ! ⚠️"
+    },
+    {
+      "id": 68,
+      "title": "Reconnaître le doux et le rugueux",
+      "emoji": "🧸",
+      "image": "✋",
+      "category": "Découverte du monde",
+      "description": "Différencier les textures douces et rugueuses par le toucher.",
+      "exercises": [
+        "Toucher différentes textures",
+        "Sac à toucher mystère",
+        "Livre des textures",
+        "Chasse aux textures"
+      ],
+      "tips": "Le coton vs le papier de verre sont des exemples parfaits ! 🎭"
+    },
+    {
+      "id": 69,
+      "title": "Connaître le vocabulaire de la maison",
+      "emoji": "🏠",
+      "image": "🏠",
+      "category": "Langage",
+      "description": "Nommer les pièces et objets de la maison : cuisine, chambre, lit, table.",
+      "exercises": [
+        "Visite guidée de la maison",
+        "Jeu de la maison de poupée",
+        "Puzzle de la maison",
+        "Où dort-on ? Où mange-t-on ?"
+      ],
+      "tips": "Jouez à 'Qu'est-ce qu'on fait dans cette pièce ?' 🛏️"
+    },
+    {
+      "id": 70,
+      "title": "Connaître les vêtements",
+      "emoji": "👔",
+      "image": "👔",
+      "category": "Langage",
+      "description": "Nommer les vêtements courants : pantalon, t-shirt, pull, jupe, robe.",
+      "exercises": [
+        "Habiller une poupée",
+        "Trier les vêtements au lavage",
+        "Choisir ses habits",
+        "Loto des vêtements"
+      ],
+      "tips": "L'autonomie vestimentaire et le vocabulaire vont ensemble ! 👗"
+    },
+    {
+      "id": 71,
+      "title": "Souffler",
+      "emoji": "💨",
+      "image": "💨",
+      "category": "Motricité bucco-faciale",
+      "description": "Apprendre à souffler : bougies, bulles, plumes.",
+      "exercises": [
+        "Souffler des bougies",
+        "Faire des bulles de savon",
+        "Faire voler une plume",
+        "Souffler dans une paille"
+      ],
+      "tips": "Excellent pour la préparation à la parole ! 🎈"
+    },
+    {
+      "id": 72,
+      "title": "Aspirer avec une paille",
+      "emoji": "🥤",
+      "image": "🥤",
+      "category": "Motricité bucco-faciale",
+      "description": "Utiliser une paille pour boire.",
+      "exercises": [
+        "Boire avec une paille",
+        "Aspirer pour attraper des petits papiers",
+        "Différentes épaisseurs de liquide",
+        "Jeu de course à la paille"
+      ],
+      "tips": "Renforce les muscles de la bouche pour parler ! 🗣️"
+    },
+    {
+      "id": 73,
+      "title": "Reconnaître les moyens de transport",
+      "emoji": "🚗",
+      "image": "🚗🚌✈️",
+      "category": "Découverte du monde",
+      "description": "Nommer voiture, bus, train, avion, bateau, vélo.",
+      "exercises": [
+        "Jouer avec des petites voitures",
+        "Observer les transports dehors",
+        "Livre sur les transports",
+        "Imiter les bruits des véhicules"
+      ],
+      "tips": "Profitez des trajets pour observer et nommer ! 🚂"
+    },
+    {
+      "id": 74,
+      "title": "Se déplacer à quatre pattes",
+      "emoji": "🐕",
+      "image": "🐕",
+      "category": "Motricité globale",
+      "description": "Se déplacer efficacement à quatre pattes.",
+      "exercises": [
+        "Imiter le chien",
+        "Course à quatre pattes",
+        "Parcours sous les tables",
+        "Jeu du tunnel"
+      ],
+      "tips": "Excellent pour la coordination croisée ! 🎯"
+    },
+    {
+      "id": 75,
+      "title": "Monter et descendre des escaliers",
+      "emoji": "🪜",
+      "image": "🪜",
+      "category": "Motricité globale",
+      "description": "Monter et descendre les escaliers en tenant la rampe.",
+      "exercises": [
+        "Un pied après l'autre en montant",
+        "Tenir la rampe",
+        "Compter les marches",
+        "Alterner les pieds progressivement"
+      ],
+      "tips": "La sécurité d'abord : toujours tenir la rampe ! 🛡️"
+    },
+    {
+      "id": 76,
+      "title": "Faire semblant (jeu symbolique)",
+      "emoji": "🎭",
+      "image": "🎭",
+      "category": "Jeu",
+      "description": "Jouer à faire semblant : dînette, docteur, école.",
+      "exercises": [
+        "Jouer à la dînette",
+        "Jouer au docteur",
+        "Jouer à la maîtresse",
+        "Faire parler les peluches"
+      ],
+      "tips": "Le jeu symbolique développe l'imagination et le langage ! 🌟"
+    },
+    {
+      "id": 77,
+      "title": "Imiter les adultes",
+      "emoji": "👨‍🍳",
+      "image": "👨‍🍳",
+      "category": "Jeu",
+      "description": "Reproduire les gestes des adultes : téléphoner, cuisiner, balayer.",
+      "exercises": [
+        "Petit balai et pelle",
+        "Cuisine dinette",
+        "Téléphone jouet",
+        "Bricolage avec outils en plastique"
+      ],
+      "tips": "Fournissez des jouets d'imitation adaptés à sa taille ! 📞"
+    },
+    {
+      "id": 78,
+      "title": "Différencier garçon et fille",
+      "emoji": "👦👧",
+      "image": "👦👧",
+      "category": "Découverte du monde",
+      "description": "Reconnaître si quelqu'un est un garçon ou une fille.",
+      "exercises": [
+        "Se reconnaître garçon ou fille",
+        "Classer les photos",
+        "Parler des différences",
+        "Livre sur le corps"
+      ],
+      "tips": "Expliquez simplement sans stéréotypes ! 🌈"
+    },
+    {
+      "id": 79,
+      "title": "Enfiler un gilet",
+      "emoji": "🦺",
+      "image": "🦺",
+      "category": "Autonomie",
+      "description": "Mettre seul un gilet ou une veste ouverte sur le devant.",
+      "exercises": [
+        "Technique bras par bras",
+        "Gros boutons ou zip",
+        "S'entraîner chaque jour",
+        "Vêtements à scratch"
+      ],
+      "tips": "Commencez par des vêtements amples et faciles ! 👕"
+    },
+    {
+      "id": 80,
+      "title": "Utiliser des gommettes",
+      "emoji": "🔘",
+      "image": "🔘",
+      "category": "Motricité fine",
+      "description": "Décoller et coller des gommettes avec précision.",
+      "exercises": [
+        "Décorer un dessin",
+        "Coller sur un point précis",
+        "Créer des motifs",
+        "Remplir une forme"
+      ],
+      "tips": "Les grosses gommettes sont plus faciles à manipuler ! 🎯"
+    },
+    {
+      "id": 81,
+      "title": "Reconnaître quelques lettres",
+      "emoji": "🅰️",
+      "image": "🅰️",
+      "category": "Langage",
+      "description": "Reconnaître les lettres de son prénom et quelques autres.",
+      "exercises": [
+        "Lettres du prénom",
+        "Chercher le A, le O",
+        "Loto des lettres",
+        "Lettres magnétiques"
+      ],
+      "tips": "Commencez par les lettres du prénom de l'enfant ! 📝"
+    },
+    {
+      "id": 82,
+      "title": "Comprendre les contraires",
+      "emoji": "↔️",
+      "image": "↔️",
+      "category": "Langage",
+      "description": "Comprendre grand/petit, haut/bas, ouvert/fermé.",
+      "exercises": [
+        "Jeu des contraires",
+        "Livre sur les contraires",
+        "Mimer les contraires",
+        "Trouver le contraire"
+      ],
+      "tips": "Les gestes aident à comprendre les opposés ! 👐"
+    },
+    {
+      "id": 83,
+      "title": "Utiliser un livre correctement",
+      "emoji": "📚",
+      "image": "📚",
+      "category": "Langage",
+      "description": "Tenir un livre à l'endroit, tourner les pages une par une.",
+      "exercises": [
+        "Lire des histoires chaque jour",
+        "Laisser l'enfant tourner les pages",
+        "Coin bibliothèque accessible",
+        "Choisir son livre"
+      ],
+      "tips": "Les livres cartonnés résistent aux petites mains ! 📖"
+    },
+    {
+      "id": 84,
+      "title": "Connaître les saisons",
+      "emoji": "🌸",
+      "image": "🌸☀️🍂❄️",
+      "category": "Découverte du monde",
+      "description": "Reconnaître printemps, été, automne, hiver et leurs caractéristiques.",
+      "exercises": [
+        "Observer les changements dehors",
+        "Habillage selon la saison",
+        "Livre des saisons",
+        "Bricolages saisonniers"
+      ],
+      "tips": "Associez chaque saison à une activité ou fête ! 🎄"
+    },
+    {
+      "id": 85,
+      "title": "Attraper une balle",
+      "emoji": "🎾",
+      "image": "🎾",
+      "category": "Motricité globale",
+      "description": "Attraper une grosse balle lancée doucement avec les deux mains.",
+      "exercises": [
+        "Balle en mousse d'abord",
+        "Distance proche puis plus loin",
+        "Bras tendus pour attraper",
+        "Jeu de passe à deux"
+      ],
+      "tips": "Commencez assis face à face pour plus de facilité ! 🤾"
+    },
+    {
+      "id": 86,
+      "title": "Faire un câlin",
+      "emoji": "🤗",
+      "image": "🤗",
+      "category": "Vivre ensemble",
+      "description": "Exprimer son affection par des câlins appropriés.",
+      "exercises": [
+        "Câlins à la famille",
+        "Câliner son doudou",
+        "Demander avant de faire un câlin",
+        "Respecter le non des autres"
+      ],
+      "tips": "Apprenez aussi le consentement : on demande avant ! 💕"
+    },
+    {
+      "id": 87,
+      "title": "Dire non",
+      "emoji": "🚫",
+      "image": "🚫",
+      "category": "Vivre ensemble",
+      "description": "Savoir dire non poliment quand on ne veut pas quelque chose.",
+      "exercises": [
+        "Non merci",
+        "Exprimer son désaccord",
+        "Jeu de rôle",
+        "Respecter le non des autres"
+      ],
+      "tips": "Dire non est important, c'est se respecter ! ✋"
+    },
+    {
+      "id": 88,
+      "title": "Reconnaître son porte-manteau",
+      "emoji": "🪝",
+      "image": "🪝",
+      "category": "Autonomie",
+      "description": "Identifier son porte-manteau à l'école grâce à son prénom ou symbole.",
+      "exercises": [
+        "Accrocher son manteau tout seul",
+        "Reconnaître son symbole",
+        "Retrouver ses affaires",
+        "Ranger dans le bon casier"
+      ],
+      "tips": "Un symbole unique aide à se repérer avant de savoir lire ! 🏷️"
+    },
+    {
+      "id": 89,
+      "title": "Suivre un parcours moteur",
+      "emoji": "🎪",
+      "image": "🎪",
+      "category": "Motricité globale",
+      "description": "Enchaîner plusieurs actions motrices sur un parcours.",
+      "exercises": [
+        "Sauter dans des cerceaux",
+        "Passer sous une table",
+        "Marcher sur une poutre",
+        "Slalomer entre des plots"
+      ],
+      "tips": "Variez les parcours pour maintenir l'intérêt ! 🏆"
+    },
+    {
+      "id": 90,
+      "title": "Danser librement",
+      "emoji": "💃",
+      "image": "💃",
+      "category": "Musique",
+      "description": "Bouger son corps en rythme sur de la musique.",
+      "exercises": [
+        "Danser sur différentes musiques",
+        "Imiter les mouvements",
+        "Danser avec des foulards",
+        "Jeu de la statue musicale"
+      ],
+      "tips": "Toutes les musiques sont bonnes, l'important c'est de bouger ! 🎶"
+    },
+    {
+      "id": 91,
+      "title": "Verbaliser une action",
+      "emoji": "🗣️",
+      "image": "🗣️",
+      "category": "Langage",
+      "description": "Dire ce qu'on est en train de faire : 'Je dessine', 'Je mange'.",
+      "exercises": [
+        "Décrire ses actions",
+        "Dire ce qu'on fait en jouant",
+        "Commenter les actions des autres",
+        "Jeu du mime à deviner"
+      ],
+      "tips": "Commentez aussi vos propres actions à voix haute ! 💭"
+    },
+    {
+      "id": 92,
+      "title": "Connaître les parties du corps des animaux",
+      "emoji": "🐾",
+      "image": "🐾",
+      "category": "Découverte du monde",
+      "description": "Nommer pattes, queue, oreilles, museau des animaux.",
+      "exercises": [
+        "Observer les animaux",
+        "Comparer avec le corps humain",
+        "Puzzle d'animaux",
+        "Dessiner un animal"
+      ],
+      "tips": "Le chat ou le chien de la maison sont d'excellents modèles ! 🐱"
+    },
+    {
+      "id": 93,
+      "title": "Planter et arroser",
+      "emoji": "🌱",
+      "image": "🌱",
+      "category": "Découverte du monde",
+      "description": "Participer au jardinage : planter des graines, arroser.",
+      "exercises": [
+        "Planter des lentilles",
+        "Arroser les plantes",
+        "Observer la pousse",
+        "Dessiner l'évolution"
+      ],
+      "tips": "Les lentilles poussent vite et motivent les enfants ! 🌿"
+    },
+    {
+      "id": 94,
+      "title": "Faire des empreintes",
+      "emoji": "🐾",
+      "image": "✋",
+      "category": "Arts",
+      "description": "Réaliser des empreintes avec différents objets et parties du corps.",
+      "exercises": [
+        "Empreintes de mains",
+        "Empreintes de pieds",
+        "Empreintes d'objets",
+        "Créer des animaux en empreintes"
+      ],
+      "tips": "La peinture lavable facilite le nettoyage ! 🎨"
+    },
+    {
+      "id": 95,
+      "title": "Trier par catégorie",
+      "emoji": "📦",
+      "image": "📦",
+      "category": "Mathématiques",
+      "description": "Classer des objets selon un critère : couleur, forme, taille.",
+      "exercises": [
+        "Trier les Lego par couleur",
+        "Ranger les formes ensemble",
+        "Tri des jouets au rangement",
+        "Jeu de classement"
+      ],
+      "tips": "Un seul critère de tri à la fois pour commencer ! 🧮"
+    },
+    {
+      "id": 96,
+      "title": "Mémoriser une comptine",
+      "emoji": "🎵",
+      "image": "🎵",
+      "category": "Langage",
+      "description": "Retenir et réciter une comptine simple par cœur.",
+      "exercises": [
+        "Répéter la comptine chaque jour",
+        "Comptines avec gestes",
+        "Chanter en famille",
+        "Finir les phrases de la comptine"
+      ],
+      "tips": "Les gestes aident énormément à mémoriser ! 🙌"
+    },
+    {
+      "id": 97,
+      "title": "Reconnaître quelques chiffres",
+      "emoji": "🔢",
+      "image": "🔢",
+      "category": "Mathématiques",
+      "description": "Identifier visuellement les chiffres 1, 2, 3.",
+      "exercises": [
+        "Chiffres magnétiques",
+        "Chercher les chiffres autour de soi",
+        "Associer chiffre et quantité",
+        "Tracer dans le sable"
+      ],
+      "tips": "Les numéros de maison, d'ascenseur sont des occasions d'apprentissage ! 🏠"
+    },
+    {
+      "id": 98,
+      "title": "Jouer seul un moment",
+      "emoji": "🧸",
+      "image": "🧸",
+      "category": "Autonomie",
+      "description": "S'occuper seul pendant un court moment (10-15 minutes).",
+      "exercises": [
+        "Jouer dans sa chambre",
+        "Activité calme autonome",
+        "Feuilleter un livre seul",
+        "Dessiner librement"
+      ],
+      "tips": "Commencez par de courtes périodes et augmentez progressivement ! ⏱️"
+    },
+    {
+      "id": 99,
+      "title": "Accepter de se séparer",
+      "emoji": "👋",
+      "image": "👋",
+      "category": "Affectif",
+      "description": "Accepter de quitter ses parents à l'école sans trop de difficultés.",
+      "exercises": [
+        "Rituel de séparation",
+        "Doudou ou objet transitionnel",
+        "Dire au revoir clairement",
+        "Parler de la journée le soir"
+      ],
+      "tips": "Un rituel court et joyeux aide à la séparation ! 😘"
+    },
+    {
+      "id": 100,
+      "title": "Être curieux et poser des questions",
+      "emoji": "❓",
+      "image": "❓",
+      "category": "Découverte du monde",
+      "description": "Développer sa curiosité en posant des questions sur le monde.",
+      "exercises": [
+        "Encourager les 'pourquoi'",
+        "Répondre aux questions",
+        "Observer et commenter",
+        "Lire des livres documentaires"
+      ],
+      "tips": "Chaque question est une opportunité d'apprentissage ! 🌟"
+    }
+  ]
+}
