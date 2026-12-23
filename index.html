@@ -2,8 +2,14 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Lumo 🌟 - Programme Scolaire</title>
+    <meta name="description" content="Des fiches pour accompagner les apprentissages de votre enfant.">
+    <meta name="theme-color" content="#240046">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="icons/favicon-48.png">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-title" content="Lumo">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -13,7 +19,7 @@
         </div>
         <div class="logo">
             <div class="logo-circle">
-                <img src="logo.png" alt="Lumo Logo">
+                <img src="icons/icon-192.png" alt="Lumo Logo">
             </div>
         </div>
         <div class="stars-container">
@@ -141,6 +147,8 @@
     </main>
 
     <footer>
+        <button id="install-btn" class="install-btn" hidden>📲 Installer l'application</button>
+        <p id="install-hint" hidden>📲 Pour installer Lumo : bouton Partager, puis « Sur l'écran d'accueil ».</p>
         <p>🌟 Lumo - Fait avec ❤️ pour les enfants</p>
     </footer>
 

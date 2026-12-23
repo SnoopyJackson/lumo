@@ -262,5 +262,44 @@ function updateProgress() {
     progressText.textContent = `${learned} / ${total} fiches apprises`;
 }
 
+// Offline support
+if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+        navigator.serviceWorker.register('sw.js')
+            .catch(error => console.error('Service worker registration failed:', error));
+    });
+}
+
+// Install button (Chrome, Edge, Android)
+function setupInstall() {
+    const installBtn = document.getElementById('install-btn');
+    let installPrompt = null;
+
+    window.addEventListener('beforeinstallprompt', (e) => {
+        e.preventDefault();
+        installPrompt = e;
+        installBtn.hidden = false;
+    });
+
+    installBtn.addEventListener('click', async () => {
+        if (!installPrompt) return;
+        installPrompt.prompt();
+        await installPrompt.userChoice;
+        installPrompt = null;
+        installBtn.hidden = true;
+    });
+
+    window.addEventListener('appinstalled', () => {
+        installBtn.hidden = true;
+    });
+
+    // iPhone and iPad have no install prompt: explain how to do it
+    const isIos = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+                  (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    const isInstalled = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+    document.getElementById('install-hint').hidden = !isIos || isInstalled;
+}
+setupInstall();
+
 // Initialize when DOM is ready
 document.addEventListener('DOMContentLoaded', init);
