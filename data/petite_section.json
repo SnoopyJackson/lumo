@@ -20,33 +20,33 @@
     },
     {
       "id": 2,
-      "title": "Reconnaître les lettres de l'alphabet",
+      "title": "Reconnaître les lettres de son prénom",
       "emoji": "🔤",
-      "image": "🅰️",
+      "image": "🔤",
       "category": "Langage",
-      "description": "Découverte des 26 lettres de l'alphabet en majuscules. L'enfant apprend à les nommer et les reconnaître.",
+      "description": "Reconnaître et nommer quelques lettres de son prénom écrit en capitales. Inutile de connaître tout l'alphabet à cet âge.",
       "exercises": [
-        "Chanter la chanson de l'alphabet",
-        "Jouer au loto des lettres",
-        "Tracer les lettres dans le sable ou la semoule",
-        "Chercher des lettres dans les magazines"
+        "Retrouver la première lettre de son prénom sur des affiches",
+        "Reconstituer son prénom avec des lettres mobiles, avec un modèle",
+        "Chercher « sa » lettre dans les livres",
+        "Décorer la grande initiale de son prénom"
       ],
-      "tips": "Les comptines alphabet aident beaucoup à mémoriser l'ordre des lettres ! 🎵"
+      "tips": "Dites le nom des lettres en les montrant. L'alphabet entier viendra plus tard."
     },
     {
       "id": 3,
-      "title": "Compter jusqu'à 3",
+      "title": "Comprendre les quantités 1, 2, 3",
       "emoji": "🔢",
       "image": "1️⃣2️⃣3️⃣",
       "category": "Mathématiques",
-      "description": "L'enfant apprend à compter de 1 à 3 en associant le nombre à une quantité d'objets.",
+      "description": "Comprendre que « trois » désigne trois objets, quels qu'ils soient et quelle que soit leur disposition.",
       "exercises": [
-        "Compter des jouets, des doigts, des bonbons",
+        "« Donne-moi 2 voitures », puis « il m'en faut 3 »",
+        "Trouver des groupes de 3 objets différents",
         "Montrer 1, 2 ou 3 doigts",
-        "Chanter '1, 2, 3, nous irons au bois'",
-        "Placer le bon nombre d'objets demandé"
+        "Mettre autant de jetons qu'il y a de points dans chaque boîte"
       ],
-      "tips": "Utilisez les comptines numériques pour rendre l'apprentissage ludique ! 🎶"
+      "tips": "Faites ajouter un objet à la fois : « deux et un, ça fait trois »."
     },
     {
       "id": 4,
@@ -73,7 +73,7 @@
       "exercises": [
         "Exercices de pince avec des pinces à linge",
         "Manipuler de petits objets",
-        "Colorier sans dépasser",
+        "Colorier de grandes formes librement",
         "Tracer des lignes et des ronds"
       ],
       "tips": "Des crayons triangulaires facilitent la bonne prise en main ! ✨"
@@ -511,7 +511,7 @@
         "Alterner les couleurs",
         "Réduire progressivement la taille"
       ],
-      "tips": "Utilisez un fil rigide au début pour faciliter l'enfilage ! 💎"
+      "tips": "Grosses perles uniquement et toujours sous surveillance : les petites présentent un risque d'étouffement."
     },
     {
       "id": 35,
@@ -526,7 +526,7 @@
         "Utiliser des emporte-pièces",
         "Mélanger les couleurs"
       ],
-      "tips": "La pâte à modeler maison est économique et sans danger ! 🏠"
+      "tips": "La pâte maison est très salée : surveillez, l'enfant ne doit pas la manger."
     },
     {
       "id": 36,
@@ -695,18 +695,18 @@
     },
     {
       "id": 47,
-      "title": "Compter jusqu'à 5",
+      "title": "Aller jusqu'à 4 ou 5 objets",
       "emoji": "🖐️",
       "image": "1️⃣2️⃣3️⃣4️⃣5️⃣",
       "category": "Mathématiques",
-      "description": "Réciter la comptine numérique jusqu'à 5 et dénombrer.",
+      "description": "Quand 1, 2 et 3 sont solides, dénombrer une petite collection jusqu'à 4, puis 5.",
       "exercises": [
-        "Compter sur ses doigts",
-        "Comptine '1, 2, 3, 4, 5, j'ai pêché un poisson'",
-        "Placer 5 objets",
-        "Jeux de doigts numériques"
+        "Déplacer les objets un par un en comptant",
+        "Redire le total : « un, deux, trois, quatre : il y en a quatre »",
+        "Mettre la table pour 4 personnes",
+        "Jouer avec un dé à points"
       ],
-      "tips": "Les doigts de la main sont le meilleur outil ! 🖐️"
+      "tips": "Le dernier nombre dit est la quantité totale : faites-le répéter."
     },
     {
       "id": 48,
@@ -864,12 +864,12 @@
       "emoji": "🛞",
       "image": "🛞",
       "category": "Motricité globale",
-      "description": "Faire des roulades sur un tapis.",
+      "description": "Rouler sur un tapis : sur le côté, puis de petites roulades avant avec aide.",
       "exercises": [
-        "Roulade avant sur matelas",
-        "Rouler sur le côté",
-        "Jeu de la boule",
-        "Roulade arrière assistée"
+        "Rouler comme un tronc d'arbre",
+        "Rouler sur une petite pente de coussins",
+        "Se balancer en boule sur le dos",
+        "Roulade avant tenue par l'adulte"
       ],
       "tips": "Toujours sur une surface molle et sécurisée ! 🛡️"
     },
@@ -1502,6 +1502,426 @@
         "Lire des livres documentaires"
       ],
       "tips": "Chaque question est une opportunité d'apprentissage ! 🌟"
+    },
+    {
+      "id": 101,
+      "title": "Comparer : plus ou moins",
+      "emoji": "⚖️",
+      "category": "Mathématiques",
+      "description": "Voir d'un coup d'œil où il y en a plus et où il y en a moins, quand l'écart est grand.",
+      "exercises": [
+        "Comparer 6 crayons et 2 crayons",
+        "Dire « il y en a plus » ou « moins »",
+        "Donner une cuillère à chaque doudou",
+        "Comparer deux assiettes de cubes"
+      ],
+      "tips": "Commencez avec une grande différence, par exemple le double."
+    },
+    {
+      "id": 102,
+      "title": "Voir une petite quantité",
+      "emoji": "🎲",
+      "category": "Mathématiques",
+      "description": "Reconnaître 1, 2 ou 3 sans compter : sur les doigts, un dé ou des points.",
+      "exercises": [
+        "Montrer vite des doigts et les cacher",
+        "Jeu avec un dé de 1 à 3 points",
+        "Associer cartes à points et objets",
+        "« Montre-moi trois » avec les doigts"
+      ],
+      "tips": "Jouez vite et souvent, quelques minutes suffisent."
+    },
+    {
+      "id": 103,
+      "title": "Composer 2 et 3",
+      "emoji": "➕",
+      "category": "Mathématiques",
+      "description": "Découvrir que 2 c'est 1 et 1, et que 3 c'est 2 et 1.",
+      "exercises": [
+        "Partager 3 cubes entre ses deux mains",
+        "Montrer 3 doigts avec les deux mains",
+        "Dire « un et un, ça fait deux »",
+        "Cacher un objet sur trois et deviner"
+      ],
+      "tips": "Faites manipuler avant de faire parler."
+    },
+    {
+      "id": 104,
+      "title": "Résoudre un petit problème",
+      "emoji": "🧺",
+      "category": "Mathématiques",
+      "description": "Trouver combien il y a après avoir ajouté ou retiré des objets.",
+      "exercises": [
+        "Deux peluches dans un sac, on en ajoute une",
+        "Retirer un crayon d'une boîte fermée",
+        "Jouer l'histoire avec de vrais objets",
+        "Vérifier en ouvrant la boîte"
+      ],
+      "tips": "Laissez chercher et vérifier : se tromper fait partie du jeu."
+    },
+    {
+      "id": 105,
+      "title": "Réciter les nombres jusqu'à 6",
+      "emoji": "🔢",
+      "category": "Mathématiques",
+      "description": "Dire la suite des nombres dans l'ordre, de un à six.",
+      "exercises": [
+        "Compter les marches",
+        "Comptines à compter",
+        "Compter avant de sauter : « ...six, partez ! »",
+        "S'arrêter au nombre demandé"
+      ],
+      "tips": "Réciter et compter des objets sont deux apprentissages différents."
+    },
+    {
+      "id": 106,
+      "title": "Comparer long et court",
+      "emoji": "📐",
+      "category": "Mathématiques",
+      "description": "Voir qu'un objet est plus long qu'un autre et retrouver un objet de même longueur.",
+      "exercises": [
+        "Aligner deux bâtons au même point de départ",
+        "Trouver un ruban aussi long que le modèle",
+        "Faire un escalier avec 3 briques",
+        "Trier des pailles longues et courtes"
+      ],
+      "tips": "Utilisez les mots « plus long que », « plus court que »."
+    },
+    {
+      "id": 107,
+      "title": "Continuer un rythme de couleurs",
+      "emoji": "🔁",
+      "category": "Mathématiques",
+      "description": "Reproduire une suite simple qui se répète : rouge, bleu, rouge, bleu.",
+      "exercises": [
+        "Recopier une tour à deux couleurs",
+        "Collier de grosses perles alternées",
+        "Alterner fourchettes et cuillères",
+        "Taper : mains, genoux, mains, genoux"
+      ],
+      "tips": "Dites le rythme à voix haute en montrant chaque élément."
+    },
+    {
+      "id": 108,
+      "title": "Trier les formes et encastrer",
+      "emoji": "🔶",
+      "category": "Mathématiques",
+      "description": "Reconnaître et classer des objets selon leur forme, même retournés.",
+      "exercises": [
+        "Boîte à formes",
+        "Toucher une forme dans un sac et retrouver la même",
+        "Puzzle à encastrement",
+        "Copier un assemblage de 3 ou 4 cubes"
+      ],
+      "tips": "Faites tourner la pièce avec la main plutôt que de la placer à sa place."
+    },
+    {
+      "id": 109,
+      "title": "Frapper les syllabes",
+      "emoji": "👏",
+      "category": "Langage",
+      "description": "Découper un mot en morceaux sonores : cho-co-lat.",
+      "exercises": [
+        "Taper les syllabes de son prénom",
+        "Sauter à chaque syllabe",
+        "Comptine en scandant",
+        "Frapper les prénoms de la famille"
+      ],
+      "tips": "C'est une première étape vers la lecture : restez dans le jeu."
+    },
+    {
+      "id": 110,
+      "title": "Bien prononcer les sons proches",
+      "emoji": "👄",
+      "category": "Langage",
+      "description": "Distinguer et articuler t/k, f/s et m/n.",
+      "exercises": [
+        "Images « cour » et « tour »",
+        "Dire « cassé » et « café »",
+        "Jouer avec « pouce » et « pouf »",
+        "Comptines avec sons répétés"
+      ],
+      "tips": "Redites le mot correctement sans faire répéter de force. En cas de doute, parlez-en au pédiatre."
+    },
+    {
+      "id": 111,
+      "title": "Faire des phrases avec « je » et « il »",
+      "emoji": "💬",
+      "category": "Langage",
+      "description": "Construire des phrases avec il, elle, ils, elles, puis je.",
+      "exercises": [
+        "Décrire ce que fait une personne sur une image",
+        "« Moi, je mange »",
+        "Relier avec « et puis »",
+        "Faire parler une marionnette"
+      ],
+      "tips": "Reformulez en allongeant : « Oui, elle monte sur le banc. »"
+    },
+    {
+      "id": 112,
+      "title": "Raconter ce qu'on a fait",
+      "emoji": "🗓️",
+      "category": "Langage",
+      "description": "Dire ce qu'on a fait, puis ce qu'on va faire.",
+      "exercises": [
+        "Raconter la sortie au parc avec des photos",
+        "Dire un moment préféré au dîner",
+        "« Après le bain, je vais... »",
+        "Raconter à un grand-parent"
+      ],
+      "tips": "Laissez du temps avant d'aider."
+    },
+    {
+      "id": 113,
+      "title": "Nommer et ranger les mots par famille",
+      "emoji": "🗂️",
+      "category": "Langage",
+      "description": "Enrichir son vocabulaire en regroupant : animaux, vêtements, couverts, fruits.",
+      "exercises": [
+        "Ranger la dînette par catégorie",
+        "Trouver l'intrus",
+        "Imagier à trier",
+        "Nommer 3 fruits"
+      ],
+      "tips": "Un nouveau mot se retient s'il est réutilisé plusieurs jours."
+    },
+    {
+      "id": 114,
+      "title": "Suivre les personnages d'une histoire",
+      "emoji": "🐻",
+      "category": "Langage",
+      "description": "Reconnaître un personnage, le nommer et dire ce qu'il fait.",
+      "exercises": [
+        "Montrer le héros à chaque page",
+        "Raconter avec une peluche",
+        "Retrouver le même personnage dans d'autres livres",
+        "Relire la même histoire"
+      ],
+      "tips": "Relire souvent la même histoire aide vraiment à comprendre."
+    },
+    {
+      "id": 115,
+      "title": "Découvrir que l'écrit parle",
+      "emoji": "📝",
+      "category": "Langage",
+      "description": "Comprendre que ce qu'on dit peut s'écrire, et que le dessin n'est pas l'écriture.",
+      "exercises": [
+        "Dicter la légende d'un dessin",
+        "Faire une liste de courses ensemble",
+        "« Écrire » une carte à sa façon",
+        "Lire les étiquettes de la maison"
+      ],
+      "tips": "Écrivez devant l'enfant en disant les mots."
+    },
+    {
+      "id": 116,
+      "title": "Écouter une autre langue",
+      "emoji": "🌍",
+      "category": "Langage",
+      "description": "Prendre plaisir à entendre et répéter des sons nouveaux.",
+      "exercises": [
+        "Comptine en anglais ou dans une langue familiale",
+        "Dire bonjour dans une autre langue",
+        "Histoire connue en deux langues",
+        "Jeu de doigts étranger"
+      ],
+      "tips": "La langue de la maison, si elle n'est pas le français, est une richesse : parlez-la."
+    },
+    {
+      "id": 117,
+      "title": "Se repérer dans la journée",
+      "emoji": "🕰️",
+      "category": "Temps et espace",
+      "description": "Ordonner les moments de la journée et comprendre avant, après, maintenant.",
+      "exercises": [
+        "Photos de la routine à remettre en ordre",
+        "Dire ce qui vient après le repas",
+        "Choisir le jeu d'après",
+        "Histoire du coucher en 3 images"
+      ],
+      "tips": "Des rituels réguliers aident l'enfant à anticiper."
+    },
+    {
+      "id": 118,
+      "title": "Dedans, dehors, sur, sous",
+      "emoji": "📦",
+      "category": "Temps et espace",
+      "description": "Comprendre et utiliser les mots qui disent où est un objet.",
+      "exercises": [
+        "Mettre le doudou sous la chaise",
+        "Cacher un jouet et le décrire",
+        "Parcours : dans le carton, sur le coussin",
+        "Ranger « à côté » du lit"
+      ],
+      "tips": "Décrivez vos gestes avec ces mots au quotidien."
+    },
+    {
+      "id": 119,
+      "title": "Refaire un petit parcours",
+      "emoji": "🗺️",
+      "category": "Temps et espace",
+      "description": "Reproduire un trajet simple et le rejouer avec une figurine.",
+      "exercises": [
+        "Suivre un parcours de coussins puis le refaire",
+        "Faire refaire le trajet à une figurine",
+        "Ranger 3 photos des lieux traversés",
+        "Apporter un objet dans une autre pièce"
+      ],
+      "tips": "Commencez avec deux ou trois étapes."
+    },
+    {
+      "id": 120,
+      "title": "Découvrir les cinq sens",
+      "emoji": "👃",
+      "category": "Découverte du monde",
+      "description": "Explorer en regardant, écoutant, touchant, sentant et goûtant.",
+      "exercises": [
+        "Deviner un objet caché par le toucher",
+        "Sentir des fruits les yeux fermés",
+        "Goûter sucré et acide",
+        "Écouter les bruits dehors"
+      ],
+      "tips": "Vérifiez les allergies avant les jeux de goût."
+    },
+    {
+      "id": 121,
+      "title": "Associer le petit et son parent",
+      "emoji": "🐣",
+      "category": "Découverte du monde",
+      "description": "Reconnaître le jeune et l'adulte : chevreau et chèvre, chiot et chien.",
+      "exercises": [
+        "Associer des photos petit-adulte",
+        "Nommer poule, coq, poussin",
+        "Observer des animaux",
+        "Imagier des familles d'animaux"
+      ],
+      "tips": "Utilisez les vrais noms : les enfants adorent les mots précis."
+    },
+    {
+      "id": 122,
+      "title": "Jouer avec l'eau et la glace",
+      "emoji": "🧊",
+      "category": "Découverte du monde",
+      "description": "Observer que l'eau coule, gèle et fond ; transporter des solides et des liquides.",
+      "exercises": [
+        "Fabriquer des glaçons et les regarder fondre",
+        "Transporter l'eau avec une passoire puis un gobelet",
+        "Mélanger sable et eau",
+        "Souffler pour faire bouger une plume"
+      ],
+      "tips": "Toujours sous la surveillance d'un adulte près de l'eau ; pas de petits glaçons en bouche."
+    },
+    {
+      "id": 123,
+      "title": "Éviter les dangers de la maison",
+      "emoji": "🚨",
+      "category": "Santé et sécurité",
+      "description": "Savoir ce qu'on ne touche pas : four, prises, produits, médicaments.",
+      "exercises": [
+        "Visite de la maison : « ça, on ne touche pas »",
+        "Trier images : permis ou interdit",
+        "Jouer à prévenir un adulte",
+        "Reconnaître « c'est chaud »"
+      ],
+      "tips": "Ces jeux ne remplacent jamais les protections et la surveillance."
+    },
+    {
+      "id": 124,
+      "title": "Traverser avec un adulte",
+      "emoji": "🚸",
+      "category": "Santé et sécurité",
+      "description": "Donner la main et s'arrêter au bord du trottoir.",
+      "exercises": [
+        "Jouer à stop et avance",
+        "Repérer le bonhomme rouge et vert",
+        "S'arrêter à chaque bordure",
+        "Parcours de rue avec des jouets"
+      ],
+      "tips": "Montrez l'exemple : attendez toujours le vert."
+    },
+    {
+      "id": 125,
+      "title": "Mon corps est à moi",
+      "emoji": "🛡️",
+      "category": "Santé et sécurité",
+      "description": "Savoir dire non à un geste qui gêne et le raconter à un adulte de confiance.",
+      "exercises": [
+        "Nommer les parties du corps avec les vrais mots",
+        "S'entraîner à dire « non, arrête »",
+        "Citer des adultes de confiance",
+        "Parler des parties intimes, couvertes par le maillot"
+      ],
+      "tips": "Dites à l'enfant qu'il ne sera jamais grondé pour avoir parlé."
+    },
+    {
+      "id": 126,
+      "title": "Rouler à draisienne ou tricycle",
+      "emoji": "🚲",
+      "category": "Motricité globale",
+      "description": "Se propulser avec les pieds et garder son équilibre.",
+      "exercises": [
+        "Avancer à deux pieds",
+        "Contourner des plots",
+        "S'arrêter à un signal",
+        "Petite pente douce"
+      ],
+      "tips": "Casque obligatoire et loin de la circulation."
+    },
+    {
+      "id": 127,
+      "title": "Jouer à des jeux collectifs",
+      "emoji": "🤾",
+      "category": "Jeu",
+      "description": "Comprendre un rôle et une règle simple avec d'autres.",
+      "exercises": [
+        "Le chat et la souris",
+        "Les déménageurs : transporter des objets",
+        "Jacques a dit",
+        "Ronde chantée"
+      ],
+      "tips": "Une règle à la fois, et le plaisir avant la victoire."
+    },
+    {
+      "id": 128,
+      "title": "Dessiner un bonhomme",
+      "emoji": "🧑‍🎨",
+      "category": "Arts",
+      "description": "Passer des grands tracés à un dessin qui représente quelque chose.",
+      "exercises": [
+        "Dessiner sur une grande feuille au mur",
+        "Craies grasses et feutres",
+        "Dessiner un membre de la famille",
+        "Raconter son dessin"
+      ],
+      "tips": "Demandez « raconte-moi » plutôt que « c'est quoi ? »."
+    },
+    {
+      "id": 129,
+      "title": "Regarder une œuvre d'art",
+      "emoji": "🖼️",
+      "category": "Arts",
+      "description": "Observer une image, dire ce qu'on voit et ce qu'on ressent.",
+      "exercises": [
+        "Chercher les ronds dans une œuvre de Sonia Delaunay",
+        "Nommer les couleurs d'un tableau",
+        "Choisir son image préférée",
+        "Refaire un motif à sa façon"
+      ],
+      "tips": "Il n'y a pas de mauvaise réponse."
+    },
+    {
+      "id": 130,
+      "title": "Écouter de la musique et bouger",
+      "emoji": "🎻",
+      "category": "Musique",
+      "description": "Écouter attentivement et traduire la musique en mouvements.",
+      "exercises": [
+        "Le Carnaval des animaux de Saint-Saëns",
+        "Marcher comme l'éléphant",
+        "Deviner un bruit du quotidien",
+        "Faire silence à la fin du morceau"
+      ],
+      "tips": "Des extraits courts, écoutés plusieurs fois."
     }
   ]
 }
